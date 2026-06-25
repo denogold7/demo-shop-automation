@@ -1,0 +1,58 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.project
+.classpath
+.settings/
+*.prefs
+
+# NetBeans
+nbproject/
+nb-configuration.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Allure
+allure-results/
+allure-report/
+
+# Playwright
+**/downloads/
+**/traces/
+
+# Env files
+.env
+*.env.local
+
+# Test data snapshots
+**/__screenshots__/
+**/__diff_output__/
